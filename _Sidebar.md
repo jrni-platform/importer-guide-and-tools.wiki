@@ -1,27 +1,25 @@
 **[Home](https://github.com/BookingBug/importer-specs/wiki)**
 
-**[Getting started | What API endpoint?](https://github.com/BookingBug/importer-specs/wiki/Getting-started-%7C-What-API-endpoint%3F)**
+**[Getting started | What API endpoint?](https://github.com/BookingBug/importer-guide-and-tools/wiki/Getting-started-%7C-What-API-endpoint%3F)**
 
-**[Basic import request](https://github.com/BookingBug/importer-specs/wiki/Basic-import-request)**
+**[Basic import request](https://github.com/BookingBug/importer-guide-and-tools/wiki/Basic-import-request)**
 
-**[Model objects | First-class](https://github.com/BookingBug/importer-specs/wiki/Model-objects-%7C-First-class)**
+**[Model objects | First-class](https://github.com/BookingBug/importer-guide-and-tools/wiki/Model-objects-%7C-First-class)**
 
-**[Model objects | Second-class](https://github.com/BookingBug/importer-specs/wiki/Model-objects-%7C-Second-class)**
+**[Model objects | Second-class](https://github.com/BookingBug/importer-guide-and-tools/wiki/Model-objects-%7C-Second-class)**
 
-**[Understanding what Actions are](https://github.com/BookingBug/importer-specs/wiki/Understanding-what-Actions-are)**
+**[Understanding what Actions are](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-what-Actions-are)**
 
-**[Examples](https://github.com/BookingBug/importer-specs/wiki/Examples)**
+**[Examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Examples)**
 
-**[FTP Integration](https://github.com/BookingBug/importer-specs/wiki/FTP-integration)**
+**[FTP Integration](https://github.com/BookingBug/importer-guide-and-tools/wiki/FTP-integration)**
 
-**[Steps to setup SFTP](https://github.com/BookingBug/importer-specs/wiki/Steps-to-setup-SFTP)**
+**[Steps to setup SFTP](https://github.com/BookingBug/importer-guide-and-tools/wiki/Steps-to-setup-SFTP)**
 
-**[Directory structure](https://github.com/BookingBug/importer-specs/wiki/Directory-structure)**
+**[Directory structure](https://github.com/BookingBug/importer-guide-and-tools/wiki/Directory-structure)**
 
-**[Reporting file names](https://github.com/BookingBug/importer-specs/wiki/Reporting-file-names)**
+**[Reporting file names](https://github.com/BookingBug/importer-guide-and-tools/wiki/Reporting-file-names)**
 
-**[Development and QA](https://github.com/BookingBug/importer-specs/wiki/Development-and-QA)**
- 
-**[Setting up SFTP for local development & QA](https://github.com/BookingBug/importer-specs/wiki/How-to-setup-SFTP-for-local-integration-testing)**
+**[Development and QA](https://github.com/BookingBug/importer-guide-and-tools/wiki/Development-and-QA)**
 
-
+**[Setting up SFTP for local development & QA](https://github.com/BookingBug/importer-guide-and-tools/wiki/How-to-setup-SFTP-for-local-integration-testing)**
