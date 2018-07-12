@@ -20,7 +20,7 @@ The Importer is an Http Api that can be called from anywhere (as long as you are
 | schedule_cron  | True          | string     | Uses the crontab format to set up a schedule for polling |
 | password       | False         | string     | If using Username/password login                         |
 
-[Configuration examples in github](https://github.com/BookingBug/importer-specs/tree/master/configurations/examples)
+[Configuration examples in github](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/tree/master/configurations/examples)
 
 ## Why its important for the Login to be allowed to rename files?
 A huge advantage of having a login that can rename files and create directories is being able to provide feedback via the FTP site. If enabled, files can be moved to show progress, reports dropped, and generally have a more efficient application.

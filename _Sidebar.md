@@ -1,4 +1,4 @@
-**[Home](https://github.com/BookingBug/importer-specs/wiki)**
+**[Home](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/wiki)**
 
 **[Getting started | What API endpoint?](https://github.com/BookingBug/importer-guide-and-tools/wiki/Getting-started-%7C-What-API-endpoint%3F)**
 

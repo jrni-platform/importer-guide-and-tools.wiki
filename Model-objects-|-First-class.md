@@ -32,7 +32,7 @@ status is used to determine what to do with the Object.
 * Many to many relationships with Person
 * One to many relationships with Resources
 
-[Company JSON Example](https://github.com/BookingBug/importer-specs/blob/master/examples/objects/company.json)
+[Company JSON Example](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/blob/master/examples/objects/company.json)
 
 | Property Name  | Required on creation       | Type       | Description                                         |
 | -------------- | -------------------------- |------------| ----------------------------------------------------|
@@ -52,7 +52,7 @@ status is used to determine what to do with the Object.
 * Has an external reference
 * Many to many relationships with Company
 
-[Person JSON Example](https://github.com/BookingBug/importer-specs/blob/master/examples/objects/person.json)
+[Person JSON Example](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/blob/master/examples/objects/person.json)
 
 | Property Name        | Required on creation       | Type            | Description                                    |
 | -------------------- | -------------------------- |-----------------| -----------------------------------------------|
@@ -71,7 +71,7 @@ status is used to determine what to do with the Object.
 * Has an external reference
 * Many to One relationship with Company
 
-[Resource JSON Example](https://github.com/BookingBug/importer-specs/blob/master/examples/objects/resource.json)
+[Resource JSON Example](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/blob/master/examples/objects/resource.json)
 
 | Property Name        | Required on creation       | Type            | Description                                    |
 | -------------------- | -------------------------- |-----------------| -----------------------------------------------|
@@ -88,7 +88,7 @@ status is used to determine what to do with the Object.
 * Has an external reference
 * Many to many relationships with Company
 
-[User JSON Example](https://github.com/BookingBug/importer-specs/blob/master/examples/objects/user.json)
+[User JSON Example](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/blob/master/examples/objects/user.json)
 
 | Property Name        | Required on creation       | Type            | Description                                    |
 | -------------------- | -------------------------- |-----------------| -----------------------------------------------|

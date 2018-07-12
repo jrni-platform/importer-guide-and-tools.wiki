@@ -187,7 +187,7 @@ If you put these to concepts together and apply it to a Bank. A company would be
 
 ### Resources:
 
-*   Specs/Tests/Tools - [https://github.com/bookingbug/importer-specs](https://github.com/bookingbug/importer-specs)
+*   Specs/Tests/Tools - [https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples)
 
 ### Example Json
 
