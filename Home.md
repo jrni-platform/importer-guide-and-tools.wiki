@@ -2,7 +2,7 @@
 
 A mechanism to easily push configuration such as *Companies*, *People (staff)*, *Resources* and *Users* into BookingBug from an external source.
 
-![High level diagram](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/blob/master/visualisations/high-level-diagram.png)
+![High level diagram](https://github.com/BookingBug/importer-specs/raw/master/visualisations/high-level-diagram.png)
 
 ## Why does the Importer exist?
 
