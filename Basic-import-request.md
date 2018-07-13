@@ -28,17 +28,16 @@ The Curl request for the API looks like this:
 
 ```bash
 curl -X POST \
-  https://bedbathstore.bookingbug.com/api/v1/admin/37000/imports \
-  -H 'App-Id: f7caacd6' \
-  -H 'App-key: 37a832ad5d61b7575c2890540c55562b' \
-  -H 'Auth-Token: KzEWHYq1tgOtcFCU0Y8uvw' \
+  https://the-corporation.bookingbug.com/api/v1/admin/37000/imports \
+  -H 'App-Id: XXXXXXX' \
+  -H 'App-key: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx' \
+  -H 'Auth-Token: xxxxxxxxxxxxxxxxxxxxxx' \
   -H 'Cache-Control: no-cache' \
   -H 'Content-Type: application/json' \
-  -H 'Postman-Token: 99b50893-b1a1-4854-8601-681fb8d97e43' \
   -d '{
   "meta": {
     "created_at": "2018-06-27T09:40:15+01:00",
-    "feed_name": "asushnet"
+    "feed_name": "The corporation"
   },
   "settings": {
     "version": "0.0.1"
@@ -46,8 +45,8 @@ curl -X POST \
   "data": {
     "companies": [
       {
-        "name": "West Lake Country Club",
-        "external_id": "34335",
+        "name": "The name of a store or Branch",
+        "external_id": "an_id",
         "object_type": "company",
         "last_modified": "2018-06-24T22:22:28+01:00",
         "status": "live"
