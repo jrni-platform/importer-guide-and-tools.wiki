@@ -10,7 +10,7 @@
 
 **[Full payload examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Full-payload-examples)**
 
-**[Understanding what Actions are](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-what-Actions-are)**
+**[Understanding Actions](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-Actions)**
 
 **[FTP Integration](https://github.com/BookingBug/importer-guide-and-tools/wiki/FTP-integration)**
 
