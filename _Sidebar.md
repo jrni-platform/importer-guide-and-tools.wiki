@@ -8,9 +8,9 @@
 
 **[Model objects | Second-class](https://github.com/BookingBug/importer-guide-and-tools/wiki/Model-objects-%7C-Second-class)**
 
-**[Understanding what Actions are](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-what-Actions-are)**
-
 **[Full payload examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Full-payload-examples)**
+
+**[Understanding what Actions are](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-what-Actions-are)**
 
 **[FTP Integration](https://github.com/BookingBug/importer-guide-and-tools/wiki/FTP-integration)**
 
