@@ -24,7 +24,7 @@ It is best to start with a basic payload
 ```
 People, Companies and Users can contain objects that are imported. You can read more about this [here](Model-objects-%7C-First-class)
 
-The Curl request for the API looks like this:
+The Curl request for the API looks like this. You will have to authenticate beforehand. Instructions on how to get an Auth Token can be found here (https://dev.bookingbug.com/docs/rest-api/authentication).
 
 ```bash
 curl -X POST \
