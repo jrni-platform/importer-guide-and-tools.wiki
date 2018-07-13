@@ -12,8 +12,7 @@ It is best to start with a basic payload
     "feed_name": "The corporation"
   },
   "settings": {
-    "version": "0.0.1",
-    "actions": ["create", "update", "delete", "activate"]
+    "version": "0.0.1"
   },
   "data": {
     "people": [],
@@ -22,4 +21,11 @@ It is best to start with a basic payload
     }
   }
 }
+```
+People, Companies and Users can contain objects that are imported. You can read more about this [here](Model-objects-%7C-First-class)
+
+The Curl request for the API looks like this:
+
+```bash
+
 ```
