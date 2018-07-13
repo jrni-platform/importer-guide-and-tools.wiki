@@ -1,5 +1,7 @@
 ## A full feed
-Below is a snippet of a feed payload. The link below will have the full copy.
+Below is a snippet of a feed payload. The link will take you to the full payload example.
+
+(https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/feeds/the-corporation.json)
 
 ```json
 {
