@@ -55,3 +55,26 @@ curl -X POST \
   }
 }'
 ```
+
+The above request will return you a response describing what happened during the Import Process. An example is shown below. There is also an Asynchronous version of the endpoint available for long running jobs.
+
+```JSON
+{
+    "internal_reference": "ec671f68-ed15-407d-8971-a919efab635d",
+    "feed_name": "The corporation",
+    "created_at": "2018-06-27T09:40:15+01:00",
+    "started_at": "2018-06-27T09:40:17+01:00",
+    "completed_at": "2018-06-27T09:40:30+01:00",
+    "status": "completed",
+    "objects_to_import": 1,
+    "objects_imported": 1,
+    "objects": [
+        {
+            "status": "created",
+            "object_type": "company",
+            "object_external_id": "an_id"
+        }
+    ]
+}
+```
+
