@@ -49,7 +49,7 @@ To test the integration using the simple method of using just a username and pas
 ```
 {
   "host": "localhost",
-  "username": "bookingbug",
+  "username": "dockeruser",
   "password": "areallysecurepassword1",
   "port": "2222",
   "schedule_cron": "* * * * *",
@@ -87,7 +87,7 @@ To explain this concept, this is (in the use case of Morgan Stanley) to be used 
 ```
 {
   "host": "localhost",
-  "username": "bookingbug",
+  "username": "dockeruser",
   "password": "areallysecurepassword1",
   "port": "2222",
   "schedule_cron": "* * * * *",
