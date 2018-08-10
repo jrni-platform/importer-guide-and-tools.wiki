@@ -10,6 +10,6 @@ Second class objects have no external id's. They can't be used as entry points f
 | locality        | False                      | string          | City or town                                   |
 | region          | False                      | string          | State or county                                |            
 | postal_code     | False                      | string          | Postcode or Zipcode                            |
-| country         | False                      | string          | See Extra Properties  (Business questions)     |  
+| country         | False                      | string          | Country     |  
 
 ## Opening hours

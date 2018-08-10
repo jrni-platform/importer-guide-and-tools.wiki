@@ -1,4 +1,4 @@
-**[Home](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples/wiki)**
+**[Home](https://github.com/BookingBug/importer-guide-and-tools/wiki)**
 
 **[Getting started | What API endpoint?](https://github.com/BookingBug/importer-guide-and-tools/wiki/Getting-started-%7C-What-API-endpoint%3F)**
 
@@ -8,9 +8,9 @@
 
 **[Model objects | Second-class](https://github.com/BookingBug/importer-guide-and-tools/wiki/Model-objects-%7C-Second-class)**
 
-**[Understanding what Actions are](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-what-Actions-are)**
+**[Full payload examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Full-payload-examples)**
 
-**[Examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Examples)**
+**[Understanding Actions](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-Actions)**
 
 **[FTP Integration](https://github.com/BookingBug/importer-guide-and-tools/wiki/FTP-integration)**
 
