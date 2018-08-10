@@ -23,14 +23,20 @@ status is used to determine what to do with the Object.
 | --------------------- | ------------------------------------------------------------------------------ |
 | live                  | Object should exist in BookingBug in an active state                           |
 | disabled              | Object should exist in BookingBug but in an inactive state                     |
-| deleted               | Object is removed from the BookingBug environmen. Potentially soft deleted     |
+| deleted               | Object is removed from the BookingBug environment. Potentially soft deleted     |
 
 ## Company
+
 * First class object
 * Responses to last_modified
 * Has an external reference
-* Many to many relationships with Person
-* One to many relationships with Resources
+
+### What its purpose?
+This object can be used to represent a location within an organisation. Another purpose of a Company is to represent hierarchy.
+
+### Relationships with other objects
+* Many to many relationship with People
+* One to many relationship with Resources
 
 [Company JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/company.json)
 
@@ -50,7 +56,12 @@ status is used to determine what to do with the Object.
 * First class object
 * Responses to last_modified
 * Has an external reference
-* Many to many relationships with Company
+
+### What its purpose?
+This object is used to represent a bookable person within a company such as an employee. They can have a schedule associated with them that powers the booking engine.
+
+### Relationships with other objects
+* Many to many relationship with Companies
 
 [Person JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/person.json)
 
@@ -69,7 +80,12 @@ status is used to determine what to do with the Object.
 * First class object
 * Responses to last_modified
 * Has an external reference
-* Many to One relationship with Company
+
+### What its purpose?
+This object is used to represent a bookable object within a company. Such as a room or piece of equipment.
+
+### Relationships with other objects
+* Many to One relationship with Companies
 
 [Resource JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/resource.json)
 
@@ -79,14 +95,20 @@ status is used to determine what to do with the Object.
 | name                 | True                       | string          | Name associated with user                      |
 | description          | False                      | string          | The description added to a resource            |
 | address              | False                      | Address         | See second class address object                |
-| telephone            | False                      | string          | Telephone assoicated with the resource         |
+| telephone            | False                      | string          | Telephone associated with the resource         |
 | created_at           | False                      | datetime        | This will be automatically set if not provided |
 
 ## User
 * First class object
 * Responses to last_modified
 * Has an external reference
-* Many to many relationships with Company
+
+### What its purpose?
+These are users that can be used to login into BookingBug Admin portal. They have a close relationship with companies. Meaning a person can login to a company they are associated with, or a company that sit below that company in the hierarchy.
+
+### Relationships with other objects
+* Many to many relationship with Companies
+* One to One relationship with Person (not required)
 
 [User JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/user.json)
 
