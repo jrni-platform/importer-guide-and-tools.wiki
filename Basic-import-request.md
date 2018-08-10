@@ -28,19 +28,6 @@ The Curl request for the API looks like this. You will have to authenticate befo
 
 ```bash
 curl -X POST \
-<<<<<<< HEAD
-  https://bedbathstore.bookingbug.com/api/v1/admin/37000/imports \
-  -H 'App-Id: f7caacd6' \
-  -H 'App-key: 37a832ad5d61b7575c2890540c55562b' \
-  -H 'Auth-Token: KzEWHYq1tgOtcFCU0Y8uvw' \
-  -H 'Cache-Control: no-cache' \
-  -H 'Content-Type: application/json' \
-  -H 'Postman-Token: 99b50893-b1a1-4854-8601-681fb8d97e43' \
-  -d '{
-  "meta": {
-    "created_at": "2018-06-27T09:40:15+01:00",
-    "feed_name": "asushnet"
-=======
   https://the-corporation.bookingbug.com/api/v1/admin/37000/imports \
   -H 'App-Id: XXXXXXX' \
   -H 'App-key: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx' \
@@ -51,7 +38,6 @@ curl -X POST \
   "meta": {
     "created_at": "2018-06-27T09:40:15+01:00",
     "feed_name": "The corporation"
->>>>>>> c6acadc1b6d18bbe71ea98e5c275ad208607fa17
   },
   "settings": {
     "version": "0.0.1"
@@ -59,13 +45,8 @@ curl -X POST \
   "data": {
     "companies": [
       {
-<<<<<<< HEAD
         "name": "West Lake Country Club",
         "external_id": "34335",
-=======
-        "name": "The name of a store or Branch",
-        "external_id": "an_id",
->>>>>>> c6acadc1b6d18bbe71ea98e5c275ad208607fa17
         "object_type": "company",
         "last_modified": "2018-06-24T22:22:28+01:00",
         "status": "live"
@@ -73,11 +54,9 @@ curl -X POST \
     ]
   }
 }'
-<<<<<<< HEAD
-=======
 ```
 
-The above request will return you a response describing what happened during the Import Process. An example is shown below. There is also an Asynchronous version of the endpoint available for long running jobs.
+The above request git ad will return you a response describing what happened during the Import Process. An example is shown below. There is also an Asynchronous version of the endpoint available for long running jobs.
 
 ```JSON
 {
@@ -97,6 +76,16 @@ The above request will return you a response describing what happened during the
         }
     ]
 }
->>>>>>> c6acadc1b6d18bbe71ea98e5c275ad208607fa17
 ```
 
+### Asynchronous endpoint
+
+Payload can get large and take time to process and that can result in a timeout because of a web server limit. That is why this is an Asynchronous version of the endpoint.
+
+When http request hits this endpoint with a POST it takes the payload and queues it up to be processed. The http endpoint will respond instantly with a response with information about where to get a progress up on the import you just started. The ID that was given to that Import when it was started will also be returned.
+
+To use the _async_ simply do the same request as above with and appended `async` added to the Url.
+
+`POST /api/v1/admin/37000/import/async`
+
+This is the recommended approach for Production processing of large data. However, while learning and debugging its recommend to use the Standard endpoint to get fast feedback.
