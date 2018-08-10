@@ -1,6 +1,3 @@
-Schedules
-----------------
-
 A persons schedule can also be Imported into the system using the Importer. A sample of the JSON below shows how someone can be made available for a single day from 9:00 to 17:00.
 
 ```JSON
