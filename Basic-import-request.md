@@ -1,5 +1,7 @@
 It is best to start with a basic payload
 
+[How to call the async endpoint](#asynchronous-endpoint)
+
 ### Properties
 * **meta:** Contains information to be logged when the import has started.
 * **settings:** Used to control behaviour during Import.
