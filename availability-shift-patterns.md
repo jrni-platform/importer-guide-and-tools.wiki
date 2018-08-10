@@ -1,6 +1,3 @@
-Shift patterns
-----------------
-
 ## What are Shift Patterns?
 
 There are two methods of providing a schedule for a person. One is to specify the individual dates and times of when that person has availability.
