@@ -1,5 +1,3 @@
-# How to get feedback?
-
 Every time an Import is started its given a new ID. This ID can be used to retrieve information about an on-going or finished import.
 
 ## Feedback summary of an Import
