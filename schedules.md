@@ -22,6 +22,10 @@ A persons schedule can also be Imported into the system using the Importer. A sa
 
 You may wish to setup a repeating pattern of availability instead of specific days. For that you can use a method called _shift patterns_.
 
+[here](Model-objects-%7C-First-class)
+
+[https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples](https://github.com/BookingBug/importer-guide-and-tools/tree/master/examples)
+
 If you want to split someones shift into two halves (maybe because of a lunch time) this can also be done.
 
 
