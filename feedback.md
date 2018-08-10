@@ -68,6 +68,20 @@ You can also get feedback on each object that as imported. This includes a _stat
 * *failed* - Object was not updated because a piece of data was invalid
 * *error* - Something went wrong inside BookingBug while trying to preform the update
 
+### Filtering objects
+
+Sometimes you are going to want to search for particular objects rather than get all of them back. To do this you can use one of the follow parameters to filter the list.
+
+* *object_types[]* - To filter for specific types. Eg person, company
+* *statuses[]* - To filter for statuses. Eg created, updated
+
+### Pagination
+
+Pagination of the objects can be done with two parameters.
+
+* *page* - What page. Starts at 1.
+* *per_page* - Number of items to return for each page. Default to 1000
+
 ## Fetch list of previous imports
 
 Using the url below you can retrieve a list of Imports.
