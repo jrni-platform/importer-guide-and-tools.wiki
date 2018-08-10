@@ -40,6 +40,8 @@ This object can be used to represent a location within an organisation. Another 
 
 [Company JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/company.json)
 
+[BookingBug Company Api](https://dev.bookingbug.com/docs/company)
+
 | Property Name  | Required on creation       | Type       | Description                                         |
 | -------------- | -------------------------- |------------| ----------------------------------------------------|
 | object_type    | True                       | string     | "company" .                                         |       
@@ -65,6 +67,8 @@ This object is used to represent a bookable person within a company such as an e
 
 [Person JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/person.json)
 
+[BookingBug People Api](https://dev.bookingbug.com/docs/people)
+
 | Property Name        | Required on creation       | Type            | Description                                    |
 | -------------------- | -------------------------- |-----------------| -----------------------------------------------|
 | object_type          | True                       | string          | "person"                                       |       
@@ -89,6 +93,8 @@ This object is used to represent a bookable object within a company. Such as a r
 
 [Resource JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/resource.json)
 
+[BookingBug Resource Api](https://dev.bookingbug.com/docs/resources)
+
 | Property Name        | Required on creation       | Type            | Description                                    |
 | -------------------- | -------------------------- |-----------------| -----------------------------------------------|
 | object_type          | True                       | string          | "resource"                                     |       
@@ -111,6 +117,8 @@ These are users that can be used to login into BookingBug Admin portal. They hav
 * One to One relationship with Person (not required)
 
 [User JSON Example](https://github.com/BookingBug/importer-guide-and-tools/blob/master/examples/objects/user.json)
+
+[BookingBug User Api](https://dev.bookingbug.com/docs/resources)
 
 | Property Name        | Required on creation       | Type            | Description                                    |
 | -------------------- | -------------------------- |-----------------| -----------------------------------------------|
