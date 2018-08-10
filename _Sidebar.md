@@ -8,7 +8,9 @@
 
 **[Model objects | Second-class](https://github.com/BookingBug/importer-guide-and-tools/wiki/Model-objects-%7C-Second-class)**
 
-**[Schedules](https://github.com/BookingBug/importer-guide-and-tools/wiki/Schedules)**
+**[Availability | Shift Patterns](https://github.com/BookingBug/importer-guide-and-tools/wiki/Availability-%7C-Schedules)**
+
+**[Availability | Schedules](https://github.com/BookingBug/importer-guide-and-tools/wiki/Availability-%7C-Shift-Patterns)**
 
 **[Full payload examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Full-payload-examples)**
 
