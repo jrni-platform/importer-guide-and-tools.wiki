@@ -12,6 +12,8 @@
 
 **[Understanding Actions](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-Actions)**
 
+**[How to get feedback on Imports](https://github.com/BookingBug/importer-guide-and-tools/wiki/feedback)**
+
 **[FTP Integration](https://github.com/BookingBug/importer-guide-and-tools/wiki/FTP-integration)**
 
 **[Steps to setup SFTP](https://github.com/BookingBug/importer-guide-and-tools/wiki/Steps-to-setup-SFTP)**
