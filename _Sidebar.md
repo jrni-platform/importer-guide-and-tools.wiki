@@ -8,6 +8,8 @@
 
 **[Model objects | Second-class](https://github.com/BookingBug/importer-guide-and-tools/wiki/Model-objects-%7C-Second-class)**
 
+**[Schedules](https://github.com/BookingBug/importer-guide-and-tools/wiki/Schedules)**
+
 **[Full payload examples](https://github.com/BookingBug/importer-guide-and-tools/wiki/Full-payload-examples)**
 
 **[Understanding Actions](https://github.com/BookingBug/importer-guide-and-tools/wiki/Understanding-Actions)**
