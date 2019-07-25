@@ -1,4 +1,4 @@
-A persons schedule can also be Imported into the system using the Importer. A sample of the JSON below shows how someone can be made available for a single day from 9:00 to 17:00.
+A persons schedule can also be Imported into the system using the Importer. A sample of the JSON below shows how someone can be made available on weekdays 9:00 to 17:00 and weekends 9:00 to 12:00.
 
 ```JSON
 {
@@ -25,7 +25,7 @@ A persons schedule can also be Imported into the system using the Importer. A sa
           "frequency": "weekly",
           "start_date": "2019-01-01T00:00:00",
           "start_time": "09:00",
-          "end_time": "17:00",
+          "end_time": "12:00",
           "by_day": [
              "saturday",
              "sunday"
