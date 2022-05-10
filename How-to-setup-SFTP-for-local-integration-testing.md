@@ -24,7 +24,7 @@ The script will:
 To check that this has worked correctly you should be able to use something such as `Filezilla` to connect to:
 * localhost
 * port: 2222
-* username: bookingbug
+* username: dockeruser
 * password: areallysecurepassword1
 
 Once connected, you should be able to put a file into the `uploads` directory locally, and should be able to see it on the SFTP server using Filezilla
